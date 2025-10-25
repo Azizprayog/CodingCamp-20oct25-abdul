@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portofolio - Scrollable Navbar</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <div class="container">
+
+    <!-- Navbar -->
+    <div class="navbar">
+      <div class="nav-left">
+        <div class="logo">P</div>
+        <div>
+          <div style="font-weight:700">My Portofolio</div>
+          <div class="kecil">Profile & Info</div>
+        </div>
+      </div>
+      <div class="nav-right">
+        <a href="#hero" class="nav-link">Home</a>
+        <a href="#contact" class="nav-link">Message Us</a>
+      </div>
+    </div>
+
+    <!-- HERO -->
+    <section id="hero" class="hero card">
+      <div class="hero-top">
+        <div>
+          <h2 id="heroTitle">Hi, Welcome To Website</h2>
+        </div>
+        <div class="kecil">Navigation / Logo</div>
+      </div>
+      <div class="banner">Banner / Photo placeholder</div>
+    </section>
+
+
+    <!-- Message Us -->
+    <section id="contact" class="contact">
+      <!-- left: form -->
+      <div class="card">
+        <h3 style="margin-top:0">Message Us</h3>
+        <form id="contactForm" novalidate>
+          <div class="form-row">
+            <label for="name">Name</label>
+            <input id="name" type="text" required>
+          </div>
+          <div class="form-row">
+            <label for="email">Email</label>
+            <input id="email" type="email" required>
+          </div>
+          <div class="form-row">
+            <label for="message">Message</label>
+            <textarea id="message" required></textarea>
+          </div>
+          <div class="actions">
+            <button id="fillSample" type="button" class="btn secondary">Isi contoh</button>
+            <button type="submit" class="btn">Kirim Pesan</button>
+          </div>
+          <div id="formStatus" class="kecil" style="margin-top:8px"></div>
+        </form>
+      </div>
+
+      <!-- right: info + sent messages -->
+      <aside class="info"> 
+        <div class="panel">
+          <strong>Contact Info</strong>
+          <div class="kecil" style="margin-top:8px">
+            Jl. Tanah pasir<br/>
+            Phone: +62 812-8089-0451
+          </div>
+        </div>
+
+        <div class="panel" id="sentMessages">
+          <strong>Sent Messages</strong>
+          <div class="empty" style="margin-top:8px">(Belum ada pesan dikirim)</div>
+        </div>
+      </aside>
+    </section>
+
+    <div class="footer">
+      © <span id="year"></span> My Company
+    </div>
+  </div>
+
+  <!-- Modal popup (nama) -->
+  <div id="nameModal" class="modal-backdrop">
+    <div class="modal" role="dialog" aria-modal="true">
+      <h3>Selamat datang!</h3>
+      <p>Masukkan nama Anda untuk melanjutkan.</p>
+      <input id="visitorName" type="text" placeholder="Nama kamu..." aria-label="Nama"/>
+      <button id="saveName" class="btn" type="button">Kirim</button>
+    </div>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+  <script src="script.js"></script>
+</body>
+</html>
